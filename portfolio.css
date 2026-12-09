@@ -340,13 +340,14 @@ body.no-custom-cursor * {
 }
 
 .btn-primary {
-  background: white;
-  color: var(--primary);
+  background: linear-gradient(135deg, var(--accent-light), var(--primary-light));
+  color: #042f2e;
+  box-shadow: 0 8px 24px -6px rgba(34, 211, 238, 0.45);
 }
 
 .btn-primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px -8px rgba(255,255,255,0.5);
+  box-shadow: 0 12px 30px -8px rgba(34, 211, 238, 0.65);
 }
 
 .btn-secondary {
@@ -363,13 +364,16 @@ body.no-custom-cursor * {
 }
 
 .btn-resume {
-  background: var(--accent-light);
-  color: var(--primary-dark);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(6px);
 }
 
 .btn-resume:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: white;
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px -8px rgba(34, 211, 238, 0.6);
 }
 
 .hero-stats {
@@ -497,6 +501,12 @@ body.no-custom-cursor * {
   padding: 0.25rem;
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .nav-kbd-hint {
   display: inline-flex;
   align-items: center;
@@ -505,12 +515,31 @@ body.no-custom-cursor * {
   font-size: 0.75rem;
   color: var(--text-muted);
   border: 1px solid var(--border);
-  padding: 0.2rem 0.5rem;
+  padding: 0.25rem 0.55rem;
   border-radius: 0.4rem;
-  margin-left: 1.5rem;
   cursor: pointer;
   background: var(--bg-gray);
   transition: var(--transition-fast);
+}
+
+.toggle-darkmode {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--bg-gray);
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.toggle-darkmode:hover {
+  border-color: var(--primary);
+  transform: scale(1.06);
 }
 
 .nav-kbd-hint:hover {
@@ -1517,10 +1546,10 @@ body.dark-mode .footer {
 /* =========================================================
    BUTTONS (FAB)
 ========================================================= */
-.toggle-darkmode,
 .back-to-top {
   position: fixed;
   right: 2rem;
+  bottom: 2rem;
   width: 3rem;
   height: 3rem;
   border: none;
@@ -1529,7 +1558,8 @@ body.dark-mode .footer {
   color: white;
   font-size: 1.4rem;
   cursor: pointer;
-  display: flex;
+  display: none;
+  opacity: 0;
   align-items: center;
   justify-content: center;
   transition: var(--transition);
@@ -1537,19 +1567,8 @@ body.dark-mode .footer {
   z-index: 999;
 }
 
-.toggle-darkmode:hover,
 .back-to-top:hover {
   transform: scale(1.1);
-}
-
-.toggle-darkmode {
-  bottom: 5rem;
-}
-
-.back-to-top {
-  bottom: 2rem;
-  display: none;
-  opacity: 0;
 }
 
 .back-to-top.show {
@@ -1713,8 +1732,8 @@ body.dark-mode .cmdk-box {
 }
 
 body.dark-mode .btn-primary {
-  background: white;
-  color: var(--primary);
+  background: linear-gradient(135deg, var(--accent-light), var(--primary-light));
+  color: #042f2e;
 }
 
 body.dark-mode .cursor-dot,
@@ -1852,7 +1871,6 @@ body.dark-mode .cursor-ring {
     padding: 1.75rem;
   }
 
-  .toggle-darkmode,
   .back-to-top {
     right: 1.25rem;
     width: 2.6rem;

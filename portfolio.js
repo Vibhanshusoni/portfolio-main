@@ -204,10 +204,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---------------------------------------------------------
   const roleTrack = document.querySelector('.hero-role-rotator .role-track');
   const roles = [
-    'Java Backend Developer',
+    'Java Backend Engineer',
+    'Associate Software Engineer',
     'Spring Boot Specialist',
-    'Microservices Architect',
-    'Backend Systems Engineer'
+    'Software Engineer — Java & Microservices'
   ];
   if (roleTrack && !prefersReducedMotion) {
     let roleIndex = 0;
@@ -510,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { label: 'Certifications', icon: 'fa-certificate', href: '#certifications' },
     { label: 'GitHub Activity', icon: 'fa-github', href: '#github' },
     { label: 'Contact', icon: 'fa-envelope', href: '#contact' },
-    { label: 'Resume (PDF)', icon: 'fa-file', href: 'https://drive.google.com/file/d/1gIXGJHWPV2FXksqi-aw1WrOh8h4v7zD-/view?usp=drive_link', external: true },
+    { label: 'Resume (PDF)', icon: 'fa-file', href: 'https://drive.google.com/file/d/1YtlVOwNM9pbokDbxMHPRe3q7lEREId6W/view?usp=sharing', external: true },
     { label: 'GitHub Profile', icon: 'fa-brands fa-github', href: 'https://github.com/Vibhanshusoni', external: true }
   ];
 
@@ -646,12 +646,12 @@ const projectDetails = {
     title: 'User-Product Microservices System',
     tech: ['Java 8', 'Spring Boot', 'Spring Cloud', 'Eureka', 'API Gateway', 'JWT', 'MySQL'],
     problem: 'Demonstrate a real, distributed microservices pattern for user and product domains with secure inter-service communication.',
-    approach: 'Engineered 5+ modular services with Eureka-based service discovery and a monorepo structure to streamline registration and development workflows.',
-    arch: ['Client', 'API Gateway', 'Eureka Discovery', 'User Service / Product Service', 'MySQL'],
+    approach: 'Engineered 5 modular services in an optimized mono-repo structure with Eureka-based service discovery to streamline registration and development workflows.',
+    arch: ['Client', 'API Gateway', 'Eureka Discovery', '5 Modular Services (Mono-Repo)', 'MySQL'],
     features: [
+      '5 modular services organized in an optimized mono-repo structure',
       'JWT validation, OTP verification, and secure password reset workflows',
-      'Modular User and Product services with independent REST APIs',
-      'Monorepo structure for efficient service registration'
+      'Modular User and Product services with independent REST APIs'
     ],
     result: 'A scalable reference system demonstrating real-world microservices patterns end to end.',
     link: 'https://github.com/Vibhanshusoni/User-Product-Microservices'
@@ -673,16 +673,17 @@ const projectDetails = {
   },
   'doctor-patient': {
     title: 'Doctor-Patient Management System',
-    tech: ['Java', 'Spring Boot', 'Spring Security', 'MySQL', 'AWS EC2', 'AWS S3'],
-    problem: 'Clinics need a reliable backend for appointment booking, patient records, and prescription management with secure file storage.',
-    approach: 'Built and solo-deployed a full backend on AWS EC2, using S3 for storing patient documents, prescriptions, and profile images.',
-    arch: ['Client', 'Spring Boot REST API', 'Spring Security', 'MySQL', 'AWS S3 (documents)'],
+    tech: ['Java', 'Spring Boot', 'Spring Security', 'MySQL', 'AWS EC2', 'AWS S3', 'JUnit'],
+    problem: 'Clinics need a reliable backend for appointment booking, patient records, and prescription management with HIPAA-aligned file storage.',
+    approach: 'Built and solo-deployed a full backend on AWS EC2, using HIPAA-aligned AWS S3 PHI storage for patient documents, prescriptions, and profile images, backed by JUnit tests.',
+    arch: ['Client', 'Spring Boot REST API', 'Spring Security', 'MySQL', 'HIPAA-Aligned AWS S3 (PHI)'],
     features: [
       'Appointment booking, patient records, and prescription management',
-      'Secure document storage using AWS S3',
+      'HIPAA-aligned AWS S3 PHI storage for sensitive patient documents',
+      'Automated JUnit test coverage for core booking and record services',
       'Solo deployment and infrastructure setup on AWS EC2'
     ],
-    result: 'A fully deployed, self-hosted backend demonstrating end-to-end ownership from code to cloud infrastructure.',
+    result: 'A fully deployed, self-hosted backend demonstrating end-to-end ownership from code and JUnit testing to cloud infrastructure.',
     link: 'https://github.com/Vibhanshusoni'
   }
 };
