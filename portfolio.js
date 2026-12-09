@@ -570,17 +570,39 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ---------------------------------------------------------
-  // COPY EMAIL
+  // COPY EMAIL + TOAST NOTIFICATION
   // ---------------------------------------------------------
-  window.copyEmail = function () {
+  function showEmailToast(message) {
+    let toast = document.querySelector('.email-toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'email-toast';
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.classList.add('show');
+    clearTimeout(toast._hideTimer);
+    toast._hideTimer = setTimeout(() => {
+      toast.classList.remove('show');
+    }, 2400);
+  }
+
+  window.copyEmail = function (skipInlineReplace = false) {
     const email = 'vibhanshusoniofficial@gmail.com';
     navigator.clipboard?.writeText(email).then(() => {
-      const el = document.getElementById('emailText');
-      if (el) {
-        const original = el.textContent;
-        el.textContent = 'Copied to clipboard!';
-        setTimeout(() => { el.textContent = original; }, 1600);
+      showEmailToast(`Email copied: ${email}`);
+      if (!skipInlineReplace) {
+        const el = document.getElementById('emailText');
+        if (el) {
+          const original = el.textContent;
+          el.textContent = 'Copied to clipboard!';
+          setTimeout(() => { el.textContent = original; }, 1600);
+        }
       }
+    }).catch(() => {
+      showEmailToast(email);
     });
   };
 

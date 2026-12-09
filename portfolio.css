@@ -1954,3 +1954,30 @@ button {
 .social-btn:hover .leetcode-icon-teal {
   filter: invert(28%) sepia(68%) saturate(1458%) hue-rotate(143deg) brightness(85%) contrast(98%);
 }
+
+/* =========================================================
+   EMAIL COPY TOAST
+========================================================= */
+.email-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 2rem;
+  transform: translate(-50%, 16px);
+  background: var(--text-primary);
+  color: var(--bg-white);
+  padding: 0.65rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-xl);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 2000;
+  white-space: nowrap;
+}
+
+.email-toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
