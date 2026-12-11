@@ -17,30 +17,41 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Vibhanshu Soni Portfolio">
     <meta property="og:title" content="Vibhanshu Soni Portfolio | Java Backend Engineer">
     <meta property="og:description"
         content="Official portfolio of Vibhanshu Soni — Associate Software Engineer building secure, scalable backend systems with Java, Spring Boot, Microservices, Kafka, Redis, and Terraform on AWS.">
     <meta property="og:url" content="https://vibhanshusoni.github.io/portfolio-main/">
     <meta property="og:image" content="https://vibhanshusoni.github.io/portfolio-main/logo.svg">
 
-    <!-- Structured Data (Person Schema for Google Search) -->
+    <!-- Structured Data (Person + WebSite Schema for Google Search) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Vibhanshu Soni",
-      "alternateName": "Vibhanshu Soni Portfolio",
-      "url": "https://vibhanshusoni.github.io/portfolio-main/",
-      "image": "https://vibhanshusoni.github.io/portfolio-main/logo.svg",
-      "jobTitle": "Associate Software Engineer (Java Backend)",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "High-Tech Infosystems"
-      },
-      "sameAs": [
-        "https://github.com/Vibhanshusoni",
-        "https://www.linkedin.com/in/vibhanshusoni98",
-        "https://leetcode.com/u/vibhanshu_soni"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Vibhanshu Soni Portfolio",
+          "alternateName": "Vibhanshu Soni",
+          "url": "https://vibhanshusoni.github.io/portfolio-main/"
+        },
+        {
+          "@type": "Person",
+          "name": "Vibhanshu Soni",
+          "alternateName": "Vibhanshu Soni Portfolio",
+          "url": "https://vibhanshusoni.github.io/portfolio-main/",
+          "image": "https://vibhanshusoni.github.io/portfolio-main/logo.svg",
+          "jobTitle": "Associate Software Engineer (Java Backend)",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "High-Tech Infosystems"
+          },
+          "sameAs": [
+            "https://github.com/Vibhanshusoni",
+            "https://www.linkedin.com/in/vibhanshusoni98",
+            "https://leetcode.com/u/vibhanshu_soni"
+          ]
+        }
       ]
     }
     </script>
