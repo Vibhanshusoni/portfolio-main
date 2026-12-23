@@ -56,9 +56,17 @@
     }
     </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://unpkg.com" crossorigin />
     <link rel="stylesheet" href="portfolio.css" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" media="print" onload="this.media='all'" />
+    <noscript>
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    </noscript>
 </head>
 
 <body>
@@ -159,6 +167,7 @@
         </ul>
     </div>
 
+    <main>
     <!-- ============================================
          ABOUT SECTION
     ============================================ -->
@@ -177,25 +186,25 @@
                 <div class="about-highlights">
                     <div class="highlight-item" data-aos="fade-up" data-aos-delay="0">
                         <i class="fas fa-shield-alt"></i>
-                        <h4>Secure Backend Systems</h4>
+                        <h3>Secure Backend Systems</h3>
                         <p>JWT with refresh token rotation, OAuth2, Spring Security, RBAC, ABAC, PBAC, CORS/CSRF
                             protection, token blacklisting, and rate limiting</p>
                     </div>
                     <div class="highlight-item" data-aos="fade-up" data-aos-delay="80">
                         <i class="fas fa-cube"></i>
-                        <h4>Microservices & Cloud IaC</h4>
+                        <h3>Microservices &amp; Cloud IaC</h3>
                         <p>Spring Cloud, Eureka Service Discovery, API Gateway, OpenFeign, Terraform (IaC), and AWS
                             (EC2, S3)</p>
                     </div>
                     <div class="highlight-item" data-aos="fade-up" data-aos-delay="160">
                         <i class="fas fa-bolt"></i>
-                        <h4>Event-Driven Performance</h4>
+                        <h3>Event-Driven Performance</h3>
                         <p>Apache Kafka producers, consumers &amp; partitions paired with Redis caching for ~30% API
                             latency improvement</p>
                     </div>
                     <div class="highlight-item" data-aos="fade-up" data-aos-delay="240">
                         <i class="fas fa-database"></i>
-                        <h4>Databases &amp; Quality</h4>
+                        <h3>Databases &amp; Quality</h3>
                         <p>MySQL, PostgreSQL, Hibernate ORM, Liquibase/Flyway migrations, query optimization, JUnit &amp;
                             Mockito (TDD)</p>
                     </div>
@@ -553,7 +562,7 @@
                     <h3>College Management System</h3>
                     <div class="project-links">
                         <a href="https://github.com/Vibhanshusoni/College-Management-System" target="_blank"
-                            class="project-link">
+                            class="project-link" aria-label="View College Management System code on GitHub">
                             <i class="fab fa-github"></i> View Code
                         </a>
                     </div>
@@ -599,7 +608,7 @@
                     <h3>Employee Management System - Secure Backend API</h3>
                     <div class="project-links">
                         <a href="https://github.com/Vibhanshusoni/Employee-Management-System" target="_blank"
-                            class="project-link">
+                            class="project-link" aria-label="View Employee Management System code on GitHub">
                             <i class="fab fa-github"></i> View Code
                         </a>
                     </div>
@@ -642,7 +651,7 @@
                     <h3>User-Product Microservices System</h3>
                     <div class="project-links">
                         <a href="https://github.com/Vibhanshusoni/User-Product-Microservices" target="_blank"
-                            class="project-link">
+                            class="project-link" aria-label="View User-Product Microservices code on GitHub">
                             <i class="fab fa-github"></i> View Code
                         </a>
                     </div>
@@ -678,7 +687,7 @@
                     <h3>Eco Route Planner Backend</h3>
                     <div class="project-links">
                         <a href="https://github.com/Vibhanshusoni/EcoRoutePlannerBackend" target="_blank"
-                            class="project-link">
+                            class="project-link" aria-label="View Eco Route Planner Backend code on GitHub">
                             <i class="fab fa-github"></i> View Code
                         </a>
                     </div>
@@ -906,7 +915,7 @@
                     <div class="cert-icon">
                         <i class="fas fa-certificate"></i>
                     </div>
-                    <h4>Data Structures & Algorithms using Java</h4>
+                    <h3>Data Structures &amp; Algorithms using Java</h3>
                     <p class="cert-issuer">DataFlair | Aug 2024</p>
                 </div>
 
@@ -914,7 +923,7 @@
                     <div class="cert-icon">
                         <i class="fas fa-certificate"></i>
                     </div>
-                    <h4>Java Fundamentals</h4>
+                    <h3>Java Fundamentals</h3>
                     <p class="cert-issuer">DataFlair | Jul 2024</p>
                 </div>
 
@@ -922,7 +931,7 @@
                     <div class="cert-icon">
                         <i class="fas fa-certificate"></i>
                     </div>
-                    <h4>Android Developer Certification</h4>
+                    <h3>Android Developer Certification</h3>
                     <p class="cert-issuer">Micro1 Certified | Jul 2025</p>
                 </div>
 
@@ -930,7 +939,7 @@
                     <div class="cert-icon">
                         <i class="fas fa-certificate"></i>
                     </div>
-                    <h4>AWS APAC Solutions Architecture Job Simulation</h4>
+                    <h3>AWS APAC Solutions Architecture Job Simulation</h3>
                     <p class="cert-issuer">Forage / AWS APAC</p>
                 </div>
 
@@ -938,7 +947,7 @@
                     <div class="cert-icon">
                         <i class="fas fa-trophy"></i>
                     </div>
-                    <h4>Hackfest 4.0 — Participant</h4>
+                    <h3>Hackfest 4.0 — Participant</h3>
                     <p class="cert-issuer">Hackathon</p>
                 </div>
             </div>
@@ -961,26 +970,26 @@
                 <div class="contact-methods">
                     <div class="contact-card" data-aos="fade-right">
                         <i class="fas fa-phone"></i>
-                        <h4>Phone</h4>
+                        <h3>Phone</h3>
                         <p><a href="tel:+918827947091">+91 88279 47091</a></p>
                     </div>
 
                     <div class="contact-card" data-aos="fade-right" onclick="copyEmail()" style="cursor: pointer;">
                         <i class="fas fa-envelope"></i>
-                        <h4>Email</h4>
+                        <h3>Email</h3>
                         <p id="emailText">vibhanshusoniofficial@gmail.com</p>
                     </div>
 
                     <div class="contact-card" data-aos="fade-left">
                         <i class="fab fa-linkedin"></i>
-                        <h4>LinkedIn</h4>
+                        <h3>LinkedIn</h3>
                         <p><a href="https://www.linkedin.com/in/vibhanshusoni98"
                                 target="_blank">linkedin.com/in/vibhanshusoni98</a></p>
                     </div>
 
                     <div class="contact-card" data-aos="fade-left">
                         <i class="fab fa-github"></i>
-                        <h4>GitHub</h4>
+                        <h3>GitHub</h3>
                         <p><a href="https://github.com/Vibhanshusoni" target="_blank">github.com/Vibhanshusoni</a>
                         </p>
                     </div>
@@ -999,7 +1008,7 @@
                     </a>
                     <a href="https://leetcode.com/u/vibhanshu_soni" target="_blank" class="social-btn">
                         <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg"
-                            class="leetcode-icon leetcode-icon-teal" alt="LeetCode Logo">
+                            class="leetcode-icon leetcode-icon-teal" alt="LeetCode Logo" width="20" height="20">
                         LeetCode
                     </a>
                     <a href="https://drive.google.com/file/d/1YtlVOwNM9pbokDbxMHPRe3q7lEREId6W/view?usp=sharing"
@@ -1023,18 +1032,19 @@
 
             <div class="github-grid">
                 <div class="card">
-                    <img src="https://streak-stats.demolab.com?user=Vibhanshusoni&theme=tokyonight" alt="GitHub Streak">
+                    <img src="https://streak-stats.demolab.com?user=Vibhanshusoni&theme=tokyonight" alt="GitHub Streak - Vibhanshusoni" width="495" height="195" loading="lazy">
                 </div>
                 <div class="card">
-                    <img src="https://streak-stats.demolab.com?user=vibhanshu054&theme=tokyonight" alt="GitHub Streak">
+                    <img src="https://streak-stats.demolab.com?user=vibhanshu054&theme=tokyonight" alt="GitHub Streak - Vibhanshu054" width="495" height="195" loading="lazy">
                 </div>
                 <div class="card">
                     <img src="https://leetcard.jacoblin.cool/vibhanshu_soni?theme=dark&ext=contest"
-                        alt="LeetCode Stats">
+                        alt="LeetCode Stats - vibhanshu_soni" width="495" height="195" loading="lazy">
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- ============================================
          FOOTER
@@ -1072,8 +1082,8 @@
     <!-- ============================================
          SCRIPTS
     ============================================ -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="portfolio.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="portfolio.js" defer></script>
 </body>
 
 </html>

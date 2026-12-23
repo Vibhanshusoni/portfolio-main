@@ -66,6 +66,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <img
             src="https://streak-stats.demolab.com?user=Vibhanshusoni&theme=${streakTheme}"
             alt="GitHub Streak - Vibhanshusoni"
+            width="495"
+            height="195"
             loading="lazy"
             onerror="this.parentElement.innerHTML='<p class=\\'card-fallback\\'>GitHub streak stats are temporarily unavailable.</p>'">
     </div>
@@ -75,6 +77,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <img
             src="https://github-readme-streak-stats.herokuapp.com/?user=vibhanshu054&theme=${streakTheme2}"
             alt="GitHub Streak - Vibhanshu054"
+            width="495"
+            height="195"
             loading="lazy"
             onerror="this.parentElement.innerHTML='<p class=\\'card-fallback\\'>GitHub streak stats are temporarily unavailable.</p>'">
     </div>
@@ -84,6 +88,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <img
             src="https://leetcard.jacoblin.cool/vibhanshu_soni?theme=${leetTheme}&ext=contest"
             alt="LeetCode Stats - vibhanshu_soni"
+            width="495"
+            height="195"
             loading="lazy"
             onerror="this.parentElement.innerHTML='<p class=\\'card-fallback\\'>LeetCode stats are temporarily unavailable.</p>'">
     </div>

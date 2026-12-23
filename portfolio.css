@@ -260,14 +260,12 @@ body.no-custom-cursor * {
   height: 6px;
   border-radius: 50%;
   background: #4ade80;
-  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.6);
   animation: pulseDot 2s infinite;
 }
 
 @keyframes pulseDot {
-  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.55); }
-  70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.55; }
 }
 
 .hero-text h1 {
@@ -535,7 +533,7 @@ body.no-custom-cursor * {
   gap: 0.3rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   border: 1px solid var(--border);
   padding: 0.25rem 0.55rem;
   border-radius: 0.4rem;
@@ -689,6 +687,7 @@ body.no-custom-cursor * {
   transform: scale(1.15) rotate(-4deg);
 }
 
+.highlight-item h3,
 .highlight-item h4 {
   font-size: 1.05rem;
   margin-bottom: 0.5rem;
@@ -1329,6 +1328,7 @@ body.no-custom-cursor * {
   transform: scale(1.15) rotate(-6deg);
 }
 
+.cert-card h3,
 .cert-card h4 {
   margin: 0 0 0.5rem 0;
   font-size: 1.05rem;
@@ -1422,6 +1422,7 @@ body.no-custom-cursor * {
   transform: scale(1.1);
 }
 
+.contact-card h3,
 .contact-card h4 {
   margin-bottom: 0.5rem;
   font-size: 1.1rem;
